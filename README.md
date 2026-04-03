@@ -41,8 +41,6 @@ This project was made during the Codesangam 2023 Event conducted by CC Club MNNI
 - **Stock Heatmap**: Check out current trends in trendy stocks though a heatmap
 - **Rewards:** In-App achievement badges for achieving certain financial targets
 
-## Images
-Few Images from the site
 
 ## Tech Stack
 
